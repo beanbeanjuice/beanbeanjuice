@@ -23,11 +23,11 @@
   <summary>⚡ Recent GitHub Activity</summary>
   
 <!--START_SECTION:activity-->
-1. ❗ Opened issue [#21](https://github.com/beanbeanjuice/EspressoShare/issues/21) in [beanbeanjuice/EspressoShare](https://github.com/beanbeanjuice/EspressoShare)
-2. ❗ Opened issue [#20](https://github.com/beanbeanjuice/EspressoShare/issues/20) in [beanbeanjuice/EspressoShare](https://github.com/beanbeanjuice/EspressoShare)
-3. ❗ Opened issue [#19](https://github.com/beanbeanjuice/EspressoShare/issues/19) in [beanbeanjuice/EspressoShare](https://github.com/beanbeanjuice/EspressoShare)
-4. ℹ️ Labeled PR [#42](https://github.com/beanbeanjuice/CoffeeCalendar/pull/42) in [beanbeanjuice/CoffeeCalendar](https://github.com/beanbeanjuice/CoffeeCalendar)
-5. 🗣 Commented on [#42](https://github.com/beanbeanjuice/CoffeeCalendar/pull/42#issuecomment-7259461405) in [beanbeanjuice/CoffeeCalendar](https://github.com/beanbeanjuice/CoffeeCalendar)
+1. 🚀 Published release [espresso-share: v1.0.2](https://github.com/beanbeanjuice/EspressoShare/releases/tag/espresso-share-v1.0.2) in [beanbeanjuice/EspressoShare](https://github.com/beanbeanjuice/EspressoShare)
+2. 🗣 Commented on [#28](https://github.com/beanbeanjuice/EspressoShare/pull/28#issuecomment-7469804039) in [beanbeanjuice/EspressoShare](https://github.com/beanbeanjuice/EspressoShare)
+3. ℹ️ Labeled PR [#28](https://github.com/beanbeanjuice/EspressoShare/pull/28) in [beanbeanjuice/EspressoShare](https://github.com/beanbeanjuice/EspressoShare)
+4. ℹ️ Unlabeled PR [#28](https://github.com/beanbeanjuice/EspressoShare/pull/28) in [beanbeanjuice/EspressoShare](https://github.com/beanbeanjuice/EspressoShare)
+5. 🎉 Merged PR [#28](https://github.com/beanbeanjuice/EspressoShare/pull/28) in [beanbeanjuice/EspressoShare](https://github.com/beanbeanjuice/EspressoShare)
 <!--END_SECTION:activity-->
 
 </details>
