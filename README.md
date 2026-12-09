@@ -23,11 +23,11 @@
   <summary>⚡ Recent GitHub Activity</summary>
   
 <!--START_SECTION:activity-->
-1. 🚀 Published release [espresso-share: v1.0.2](https://github.com/beanbeanjuice/EspressoShare/releases/tag/espresso-share-v1.0.2) in [beanbeanjuice/EspressoShare](https://github.com/beanbeanjuice/EspressoShare)
-2. 🗣 Commented on [#28](https://github.com/beanbeanjuice/EspressoShare/pull/28#issuecomment-7469804039) in [beanbeanjuice/EspressoShare](https://github.com/beanbeanjuice/EspressoShare)
-3. ℹ️ Labeled PR [#28](https://github.com/beanbeanjuice/EspressoShare/pull/28) in [beanbeanjuice/EspressoShare](https://github.com/beanbeanjuice/EspressoShare)
-4. ℹ️ Unlabeled PR [#28](https://github.com/beanbeanjuice/EspressoShare/pull/28) in [beanbeanjuice/EspressoShare](https://github.com/beanbeanjuice/EspressoShare)
-5. 🎉 Merged PR [#28](https://github.com/beanbeanjuice/EspressoShare/pull/28) in [beanbeanjuice/EspressoShare](https://github.com/beanbeanjuice/EspressoShare)
+1. ℹ️ Labeled PR [#15](https://github.com/beanbeanjuice/PacketLossChecker/pull/15) in [beanbeanjuice/PacketLossChecker](https://github.com/beanbeanjuice/PacketLossChecker)
+2. 🗣 Commented on [#15](https://github.com/beanbeanjuice/PacketLossChecker/pull/15#issuecomment-7541263510) in [beanbeanjuice/PacketLossChecker](https://github.com/beanbeanjuice/PacketLossChecker)
+3. ℹ️ Unlabeled PR [#15](https://github.com/beanbeanjuice/PacketLossChecker/pull/15) in [beanbeanjuice/PacketLossChecker](https://github.com/beanbeanjuice/PacketLossChecker)
+4. 🚀 Published release [v1.2.0](https://github.com/beanbeanjuice/PacketLossChecker/releases/tag/v1.2.0) in [beanbeanjuice/PacketLossChecker](https://github.com/beanbeanjuice/PacketLossChecker)
+5. 🎉 Merged PR [#15](https://github.com/beanbeanjuice/PacketLossChecker/pull/15) in [beanbeanjuice/PacketLossChecker](https://github.com/beanbeanjuice/PacketLossChecker)
 <!--END_SECTION:activity-->
 
 </details>
